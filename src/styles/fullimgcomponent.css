@@ -1,0 +1,10 @@
+.div-full-img{
+    width: 900px;
+    height: 900px;
+}
+
+.div-full-img img{
+    width: 800px;
+    height: 800px;
+    object-fit: contain;
+}

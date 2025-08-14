@@ -1,0 +1,32 @@
+.home-container {
+    display: flex;
+}
+
+.div-left-container {
+    width: 50%;
+    background-color: #ffffff;
+    height: 100vb;
+    
+}
+
+.div-right-container {
+    width: 50%;
+    background-color: #F2F2F2;
+    height: 100vb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+@media screen and (max-width: 1000px) {
+    .div-right-container {
+        display: none;
+    }
+
+    .div-left-container {
+        width: 100%;
+        background-color: #FFFFFF;
+        height: 100vb;
+    }
+}

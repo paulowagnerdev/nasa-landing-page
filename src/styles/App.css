@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+
+}
+
+.background-texture{
+  background-image: url("../assets/background.png");
+  background-position: center;
+  background-repeat: repeat;
+}
+
+.strait-regular {
+  font-family: "Strait", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+}
