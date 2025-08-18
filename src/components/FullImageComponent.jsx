@@ -1,19 +1,25 @@
+import { useState } from 'react';
 import '../styles/fullimgcomponent.css'
-import logo from "../assets/logo.png"
 
-const FullImageComponent = ({ imgClicked }) => {
+
+const FullImageComponent = ({ imgClicked, orientation }) => {
+
+
     if (imgClicked.isClicked == false) {
         return (
             <div className="div-full-img">
-                <img src={logo} alt="logo" />
+
             </div>
         )
     }
     return (
-        <div className="div-full-img">
-            <img src={imgClicked.link} alt={imgClicked.description} />
-        </div>
+        <>
+            <div className={`div-full-img ${orientation}`} key={imgClicked.id} >
+                <img className={`${orientation}`} src={imgClicked.link} alt={imgClicked.description} key={imgClicked.id} />
+            </div>
+        </>
     )
 };
 
 export default FullImageComponent;
+

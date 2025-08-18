@@ -39,7 +39,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-   transition: 0.5s;
+  transition: 0.5s;
+  animation: 3s reveal;
 }
 
 .div-img-grid:hover{
@@ -73,6 +74,15 @@
   animation: spin 0.7s infinite;
 }
 
+.div-text-found{
+  width: 100%;
+  height: 50vb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
 
 @keyframes spin {
   from {
@@ -82,3 +92,4 @@
     transform: rotate(360deg);
   }
 }
+

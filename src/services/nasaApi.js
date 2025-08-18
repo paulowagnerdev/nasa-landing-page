@@ -35,13 +35,13 @@ function hrefImg(collection) {
         const link = item.links?.[0]?.href;
         const description = item.data?.[0]?.description;
 
-        if ( link && description && imgObj.length < 50) {
+        if ( link && description && imgObj.length < 70) {
             const obj = { id, link, description };
             imgObj.push(obj);
             id++;
         }
-
+        
     });
 
     return imgObj
-}
+} 

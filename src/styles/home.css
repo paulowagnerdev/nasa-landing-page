@@ -19,14 +19,3 @@
    
 }
 
-@media screen and (max-width: 1000px) {
-    .div-right-container {
-        display: none;
-    }
-
-    .div-left-container {
-        width: 100%;
-        background-color: #FFFFFF;
-        height: 100vb;
-    }
-}
