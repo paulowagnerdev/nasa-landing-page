@@ -62,6 +62,29 @@ body {
   }
 }
 
+@keyframes reveal3 {
+  0% {
+    clip-path: circle(0%);
+    filter: blur(12px) brightness(.7);
+    opacity: 0;
+
+  }
+
+  50% {
+    clip-path: circle(50%);
+    filter: none;
+    opacity: 0.5;
+
+  }
+
+  100% {
+    clip-path: circle(100%);
+    filter: none;
+    opacity: 1;
+
+  }
+}
+
 
 
 @media screen and (max-width: 1800px) {

@@ -6,15 +6,21 @@
 
 .div-full-img img {
     object-fit: fill;
+    transition: 1s;
     animation: 1s reveal2;
 }
 
-.portrait{
+.div-full-img img:hover {
+    filter: brightness(30%);
+    cursor: pointer;
+}
+
+.portrait {
     width: 850px;
     height: 1000px;
 }
 
-.landscape{
+.landscape {
     width: 900px;
     height: 750px;
 }
